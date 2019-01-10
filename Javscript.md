@@ -25,18 +25,6 @@
   1. [Соглашение об именовании](#naming-conventions)
   1. [Аксессоры](#accessors)
   1. [События](#events)
-  1. [Поддержка ECMAScript 5](#ecmascript-5-compatibility)
-  1. [Возможности ECMAScript 6+ (ES 2015+)](#ecmascript-6-es-2015-styles)
-  1. [Стандартная библиотека](#standard-library)
-  1. [Тестирование](#testing)
-  1. [Производительность](#performance)
-  1. [Ресурсы](#resources)
-  1. [В реальной жизни](#in-the-wild)
-  1. [Переводы](#translation)
-  1. [Пообщаться с разработчиками Airbnb](#chat-with-us-about-javascript)
-  1. [Участники перевода](#contributors)
-  1. [Лицензия](#license)
-  1. [Поправки](#amendments)
 
 ## <a name="types">Типы</a>
 
